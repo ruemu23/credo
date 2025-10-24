@@ -1,3 +1,6 @@
+import 'react-native-gesture-handler';   // must be first: sets up native gestures
+import 'react-native-reanimated';        // reanimated runtime
+
 import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
@@ -17,6 +20,9 @@ export default function RootLayout() {
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
+         <Stack.Screen name="(drawer)" options={{ headerShown: false }} />
+  {/* Hide headers for these standalone screens */}
+          <Stack.Screen name="fullscreen" options={{ headerShown: false }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>

@@ -23,6 +23,20 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
         }}
       />
+        <Tabs.Screen
+        name="about"
+        options={{
+          title: 'About',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="info.circle.fill" color={color} />,
+        }}
+      />
+           <Tabs.Screen
+        name="contact"
+        options={{
+          title: 'Contact',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="car.circle.fill" color={color} />,
+        }}
+      />
       <Tabs.Screen
         name="explore"
         options={{
@@ -30,6 +44,21 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+     
+<Tabs.Screen
+  name="menu/index"
+  options={{
+    title: 'Menu',
+    tabBarIcon: ({ color }) => (
+      <IconSymbol size={28} name="line.3.horizontal.circle.fill" color={color} />
+    ),
+  }}
+/>
+
+<Tabs.Screen name="menu/(drawer)" options={{ href: null }} />
+
+
+
     </Tabs>
   );
 }
